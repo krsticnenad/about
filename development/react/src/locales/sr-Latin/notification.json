@@ -1,0 +1,119 @@
+{
+    "RESET_PASSWORD": {
+        "SUCCESS": {
+            "TITLE": "Postavka nove lozinke",
+            "MESSAGE": "Uspešno ste postavili novu lozinku."
+        },
+        "ERROR": {
+            "TITLE": "Postavka nove lozinke",
+            "MESSAGE": "Došlo je do greške prilikom postavljanja nove lozinke."
+        }
+    },
+    "FORGOT_PASSWORD": {
+        "SUCCESS": {
+            "TITLE": "Postavka nove lozinke",
+            "MESSAGE": "Uspešno ste poslali zahtev za postavku nove lozinke."
+        },
+        "ERROR": {
+            "TITLE": "Postavka nove lozinke",
+            "MESSAGE": "Došlo je do greške prilikom slanja zahteva za postavku nove lozinke."
+        }
+    },
+    "NEW_BRANCH": {
+        "SUCCESS": {
+            "TITLE": "Uspešno dodavanje",
+            "MESSAGE": "Nova filijala je uspešno dodata."
+        }
+    },
+    "EDIT_BRANCH": {
+        "SUCCESS": {
+            "TITLE": "Uspešno ažuriranje",
+            "MESSAGE": "Uspešno ste ažurirali profil filijale."
+        },
+        "ERROR": {
+            "TITLE": "Neuspešno ažuriranje",
+            "MESSAGE": "Došlo je do greške prilikom ažuriranja profila filijale. Pokušajte ponovo."
+        }
+    },
+    "ADD_MASTER_ACCOUNT": {
+        "SUCCESS": {
+            "TITLE": "Uspešno dodavanje",
+            "MESSAGE": "Novi master nalog je uspešno dodat."
+        },
+        "ERROR": {
+            "TITLE": "Neuspešna registracija korisnika",
+            "MESSAGE": "Došlo je do greške prilikom dodavanja master naloga. Pokušajte ponovo."
+        }
+    },
+    "EDIT_MASTER_ACCOUNT": {
+        "SUCCESS": {
+            "TITLE": "Uspešno ažuriranje",
+            "MESSAGE": "Uspešno ste ažurirali profil master korisnika."
+        },
+        "ERROR": {
+            "TITLE": "Neuspešno ažuriranje",
+            "MESSAGE": "Došlo je do greške prilikom ažuriranja profila master korisnika. Pokušajte ponovo."
+        }
+    },
+    "ADD_PRESCRIBER": {
+        "SUCCESS": {
+            "TITLE": "Uspešno dodavanje",
+            "MESSAGE": "Novi propisivač je uspešno dodat."
+        },
+        "ERROR": {
+            "TITLE": "Neuspešno dodavanje",
+            "MESSAGE": "Došlo je do greške prilikom dodavanja novog propisivača. Pokušajte ponovo."
+        }
+    },
+    "EDIT_PRESCRIBER": {
+        "SUCCESS": {
+            "TITLE": "Uspešno ažuriranje",
+            "MESSAGE": "Uspešno ste ažurirali profil propisivača."
+        },
+        "ERROR": {
+            "TITLE": "Neuspešno ažuriranje",
+            "MESSAGE": "Došlo je do greške prilikom ažuriranja profila propisivača. Pokušajte ponovo."
+        }
+    },
+    "SEND_A_QUESTION": {
+        "SUCCESS": {
+            "TITLE": "Uspešno poslano pitanje",
+            "MESSAGE": "Vaše pitanje je uspešno poslato. Odgovorićemo što je pre moguće."
+        },
+        "ERROR": {
+            "TITLE": "Neuspešno slanje pitanja",
+            "MESSAGE": "Došlo je do greške prilikom slanja pitanja. Pokušajte ponovo."
+        }
+    },
+    "EMPTY_STATE": {
+        "TITLE": "Nema podataka",
+        "LIABILITIES": "Nema zaduženja za tekući mesec.",
+        "LIABILITIES_TO_MANUFACTURERS": "Nema zaduženja ka proizvođačima za tekući mesec.",
+        "USER_ACCOUNTS": "Nema kreiranih korisničkih računa.",
+        "ACTIVE_CONTRACTS": "Nema aktivnih ugovora.",
+        "ARCHIVED_CONTRACTS": "Nema arhiviranih ugovora."
+    },
+    "ADD_MULTIPLE_DOCUMENTS": {
+        "RULES_OF_USE": {
+            "SUCCESS": {
+                "MESSAGE": "Dokumenta o pravilima korišćenja su uspešno dodata."
+            }
+        },
+        "PERSONAL_DATA": {
+            "SUCCESS": {
+                "MESSAGE": "Dokumenta za obradu podataka ličnosti su uspešno dodata."
+            }
+        },
+        "USER_CONTRACTS": {
+            "SUCCESS": {
+                "MESSAGE": "Ugovori sa korisnikom su uspešno dodati."
+            }
+        }
+    },
+    "FILE_UPLOAD": {
+        "ERROR": {
+            "FILE_TOO_LARGE": "Datoteka {{file}} je prevelika. Maksimalna dozvoljena veličina iznosi 50 MB.",
+            "FILE_NOT_SUPPORTED": "Tip {{type}} datoteke {{file}} nije podržan."
+        }
+    }
+}

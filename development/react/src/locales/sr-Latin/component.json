@@ -1,0 +1,39 @@
+{
+    "DIALOG": {
+        "LOGIN": {
+            "TITLE": "Prijavi se",
+            "DESCRIPTION": "Dobrodošli. Morate se prijaviti da bi nastavili dalje."
+        },
+        "REGISTER": {
+            "TITLE": "Registrujte se",
+            "DESCRIPTION": "Popunite formu za registraciju."
+        },
+        "FORGOT_PASSWORD": {
+            "TITLE": "Postavka nove lozinke",
+            "DESCRIPTION": "Unesite korisničko ime da biste postavili novu lozinku."
+        },
+        "RESET_PASSWORD": {
+            "TITLE": "Postavite novu lozinku",
+            "DESCRIPTION": "Unesite novu lozinku."
+        },
+        "INSTITUTION_VERIFICATION": {
+            "TITLE": "Potvrda naloga",
+            "DESCRIPTION": "Kako bi mogli da potvrdimo ovu instituciju, neophodno je da prethodno dodelite vendora instituciji. Molimo vas da to uradite pre potvrde."
+        },
+        "ADD_NEW_BRANCH": {
+            "TITLE": "Dodaj novu filijalu"
+        },
+        "ADD_MASTER_ACCOUNT": {
+            "TITLE": "Dodaj master nalog"
+        },
+        "ADD_PRESCRIBER": {
+            "TITLE": "Dodaj propisivača"
+        },
+        "PRESCRIBER_PROFILE": {
+            "TITLE": "Profil propisivača"
+        },
+        "ADD_MULTIPLE_DOCUMENTS": {
+            "TITLE": "Dodavanje dokumenta"
+        }
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "COMMON": {
+        "VALIDATION": {
+            "REQUIRED": "Поље је обавезно",
+            "DIGITS_ONLY": "Поље мора садржати само бројеве",
+            "MIN_4_CHARS": "Поље мора имати минимум 4 карактера",
+            "INVALID_ENTRY": "Неисправан унос",
+            "EXACT_8_CHARS": "Поље мора имати тачно 8 цифара",
+            "EXACT_9_CHARS": "Поље мора имати тачно 9 цифара",
+            "FILE_SIZE_TOO_BIG": "Превелика величина фајла (макс 50MB)",
+            "MAX_NUMBER_OF_FILES": "Максимално 10 фајлова"
+        }
+    },
+    "USERNAME": {
+        "LABEL": "Корисничко име",
+        "PLACEHOLDER": "Унеси корисничко име"
+    },
+    "PASSWORD": {
+        "LABEL": "Лозинка",
+        "PLACEHOLDER": "Унеси лозинку",
+        "VALIDATION": {
+            "MIN_LENGTH": "Лозинка мора да садржи минимум 8 карактера",
+            "MATCH_ONE_UPPERCASE_LETTER": "Лозинка мора да садржи бар једно велико слово",
+            "MATCH_ONE_NUMBER": "Лозинка мора да садржи бар један број",
+            "MATCH_ONE_SPECIAL_CHAR": "Лозинка мора да садржи бар један специјалан карактер"
+        }
+    },
+    "NEW_PASSWORD": {
+        "LABEL": "Нова лозинка",
+        "PLACEHOLDER": "Унеси нову лозинку"
+    },
+    "REPEAT_PASSWORD": {
+        "LABEL": "Понови лозинку",
+        "PLACEHOLDER": "Унеси лозинку",
+        "VALIDATION": {
+            "MISSMATCH": "Лозинке се не поклапају"
+        }
+    },
+    "INSTITUTION_NAME": {
+        "LABEL": "Назив институције"
+    },
+    "INSTITUTION_ADDRESS": {
+        "LABEL": "Адреса институције"
+    },
+    "TAX_ID": {
+        "LABEL": "ПИБ"
+    },
+    "REGISTRATION_NUMBER": {
+        "LABEL": "Матични број"
+    },
+    "LEGAL_REPRESENTATIVE_FIRST_NAME": {
+        "LABEL": "Име законског заступника"
+    },
+    "LEGAL_REPRESENTATIVE_LAST_NAME": {
+        "LABEL": "Презиме законског заступника"
+    },
+    "LEGAL_REPRESENTATIVE_NATIONAL_ID": {
+        "LABEL": "ЈМБГ законског заступника",
+        "VALIDATION": {
+            "EXACT_LENGTH": "ЈМБГ мора имати тачно 13 цифара"
+        }
+    },
+    "LEGAL_FIRST_NAME": {
+        "LABEL": "Име заступника"
+    },
+    "LEGAL_LAST_NAME": {
+        "LABEL": "Презиме заступника"
+    },
+    "PHONE": {
+        "LABEL": "Телефон",
+        "PLACEHOLDER": "Унеси телефон",
+        "VALIDATION": {
+            "INVALID": "Телефон није валидан"
+        }
+    },
+    "EMAIL": {
+        "LABEL": "Е-мејл",
+        "PLACEHOLDER": "Унеси е-мејл",
+        "VALIDATION": {
+            "INVALID": "Е-мејл није валидан"
+        }
+    },
+    "CATEGORY": {
+        "LABEL": "Категорија",
+        "PLACEHOLDER": "Изабери категорију"
+    },
+    "QUESTION": {
+        "LABEL": "Постави питање",
+        "PLACEHOLDER": "Унесите питање (макс. 5000 карактера)",
+        "VALIDATION": {
+            "MAX_LENGTH": "Максимално 5000 карактера"
+        }
+    },
+    "CHOOSE_VENDOR": {
+        "LABEL": "Вендор",
+        "PLACEHOLDER": "Изаберите вендора"
+    },
+    "CHOOSE_BRANCH": {
+        "LABEL": "Филијала",
+        "PLACEHOLDER": "Изаберите филијалу"
+    },
+    "CHOOSE_MASTER_ACCOUNT": {
+        "LABEL": "Мастер налог",
+        "PLACEHOLDER": "Изаберите мастер налог"
+    },
+    "NAME": {
+        "LABEL": "Назив",
+        "PLACEHOLDER": "Унеси назиц"
+    },
+    "ADDRESS": {
+        "LABEL": "Адреса",
+        "PLACEHOLDER": "Унеси адресу"
+    },
+    "FIRST_NAME": {
+        "LABEL": "Име",
+        "PLACEHOLDER": "Унеси име"
+    },
+    "LAST_NAME": {
+        "LABEL": "Презиме",
+        "PLACEHOLDER": "Унеси презиме"
+    },
+    "NATIONAL_ID": {
+        "LABEL": "ЈМБГ",
+        "PLACEHOLDER": "Унеси ЈМБГ",
+        "VALIDATION": {
+            "EXACT_LENGTH": "ЈМБГ мора имати тачно 13 цифара"
+        }
+    },
+    "PRESCRIBER_FIRST_NAME": {
+        "LABEL": "Име прописивача",
+        "PLACEHOLDER": "Унесите име прописивача"
+    },
+    "LICENCE_NUMBER": {
+        "LABEL": "Број лиценце",
+        "PLACEHOLDER": "Унесите број лиценце"
+    }
+}

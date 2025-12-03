@@ -1,0 +1,25 @@
+{
+    "INFO_SECTION": {
+        "HEADING": "Platforma javnog servisa",
+        "DESCRIPTION": "Lorem ipsum odor amet, consectetuer adipiscing elit. Urna lobortis ridiculus fermentum facilisis eu leo, inceptos ante. Eget imperdiet hac donec sodales pretium pulvinar sed pretium. Hac libero efficitur, vitae eros molestie pellentesque efficitur. Ultrices adipiscing aptent ut class amet. Blandit nulla sem donec viverra faucibus sed. Ullamcorper metus senectus massa; dictum erat netus tristique. Hendrerit maecenas fusce conubia litora magna eros ornare dapibus hendrerit.",
+        "BENEFIT": "Lorem ipsum odor amet, consectetuer adipiscing elit."
+    },
+    "PRICELIST_SECTION": {
+        "HEADING": "Cenovnik",
+        "DESCRIPTION": "Lorem ipsum odor amet, consectetuer adipiscing elit. Urna lobortis ridiculus fermentum facilisis eu leo, inceptos ante. Eget imperdiet hac donec sodales pretium pulvinar sed pretium. Hac libero efficitur, vitae eros molestie pellentesque efficitur. Ultrices adipiscing aptent ut class amet. Blandit nulla sem donec viverra faucibus sed. Ullamcorper metus senectus massa; dictum erat netus tristique. Hendrerit maecenas fusce conubia litora magna eros ornare dapibus hendrerit."
+    },
+    "DOCS_SECTION": {
+        "HEADING": "Potrebna dokumentacija",
+        "DESCRIPTION": "Lorem ipsum odor amet, consectetuer adipiscing elit. Urna lobortis ridiculus fermentum facilisis eu leo, inceptos ante. Eget imperdiet hac donec sodales pretium pulvinar sed pretium. Hac libero efficitur, vitae eros molestie pellentesque efficitur. Ultrices adipiscing aptent ut class amet. Blandit nulla sem donec viverra faucibus sed. Ullamcorper metus senectus massa; dictum erat netus tristique. Hendrerit maecenas fusce conubia litora magna eros ornare dapibus hendrerit.",
+        "BENEFIT": "Lorem ipsum odor amet, consectetuer adipiscing elit."
+    },
+    "HELP_SECTION": {
+        "HEADING": "Pomoć",
+        "DESCRIPTION": "Lorem ipsum odor amet, consectetuer adipiscing elit. Urna lobortis ridiculus fermentum facilisis eu leo, inceptos ante. Eget imperdiet hac donec sodales pretium pulvinar sed pretium. Hac libero efficitur, vitae eros molestie pellentesque efficitur. Ultrices adipiscing aptent ut class amet. Blandit nulla sem donec viverra faucibus sed. Ullamcorper metus senectus massa; dictum erat netus tristique. Hendrerit maecenas fusce conubia litora magna eros ornare dapibus hendrerit."
+    },
+    "FOOTER_SECTION": {
+        "CONTRACT": "Ugovor",
+        "RULES_OF_USE": "Pravila korišćenja",
+        "PERSONAL_DATA": "Obrada podataka ličnosti"
+    }
+}

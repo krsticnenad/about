@@ -1,0 +1,38 @@
+{
+  "firstName": {
+    "label": "First name",
+    "placeholder": "Enter first name"
+  },
+  "lastName": {
+    "label": "Last name",
+    "placeholder": "Enter last name"
+  },
+  "email": {
+    "label": "Email",
+    "placeholder": "awesome@mail.com"
+  },
+  "username": {
+    "label": "Username",
+    "placeholder": "Enter super cool username"
+  },
+  "password": {
+    "label": "Password",
+    "placeholder": "Super secret password"
+  },
+  "repeatPassword": {
+    "label": "Repeat password",
+    "placeholder": "Repeat super secret password"
+  },
+  "day": {
+    "label": "Day",
+    "placeholder": "DD"
+  },
+  "month": {
+    "label": "Month",
+    "placeholder": "MM"
+  },
+  "year": {
+    "label": "Year",
+    "placeholder": "YYYY"
+  }
+}

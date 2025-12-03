@@ -1,0 +1,17 @@
+{
+    "INFO": "Инфо",
+    "INFO_TABLE": "Инфо табла",
+    "E_TABLE": "еТабла",
+    "OVERVIEW": "Преглед",
+    "REGISTRATION": "Регистрација",
+    "PRICE_LIST": "Ценовник",
+    "DOCS": "Документација",
+    "HELP": "Помоћ",
+    "ANALYTICS": "Аналитика",
+    "USER_ACCOUNTS": "Кориснички рачуни",
+    "FINANCIAL_ADMINISTRATION": "Финансијско администрирање",
+    "INSTITUTIONAL_CONFIRMATION": "Потврда институције",
+    "MANAGEMENT": "Менаџмент",
+    "USER_MANAGEMENT": "Менаџмент корисника",
+    "TECHNICAL_ADMINISTRATION": "Техничко администрирање"
+}
